@@ -3,6 +3,8 @@ import pandas as pd
 import math
 from pathlib import Path
 
+st.title("🎈 My new app")
+st.title("🎈 My new Streamlit app")
 # Set the title and favicon that appear in the Browser's tab bar.
 st.set_page_config(
     page_title='GDP dashboard',
